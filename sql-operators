@@ -1,0 +1,12 @@
+## SQL-OPERATORS : they are the symbols uiised to perform operations on data
+1.ARITHMETIC OPERATORS : +,-,*,/,%
+example : select *from 10+4;
+2.COMPARISON OPERATORS : =,!= or <>,>,<,>=,<=
+3.LOGICAL OPERATOR : and,or,notall,any,between,exist,in,,like,some
+AND : both conditions are true
+OR : atleast one condition true
+NOT : reverse the condition
+4.BITWISE : &,|,^
+5.COMPOUND OPERATORS : +=,-=,*=,/=,%=,&=,^-,^-=,|*=
+6.SPECIAL OPERATORS :between,in,,like,exists,all,any,some
+
